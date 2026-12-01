@@ -19,7 +19,7 @@
             "open_issues": 44,
             "owner": "wasabeef",
             "repo": "awesome-android-ui",
-            "stars": 58733,
+            "stars": 58751,
             "topics": [
               "android",
               "awesome",
@@ -117,11 +117,11 @@
             "id": 75643096,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T17:57:51Z",
-            "open_issues": 805,
+            "last_commit": "2026-12-01T03:17:25Z",
+            "open_issues": 804,
             "owner": "material-components",
             "repo": "material-components-android",
-            "stars": 17491,
+            "stars": 17495,
             "topics": [
               "android",
               "material-components",
@@ -243,7 +243,7 @@
             "open_issues": 214,
             "owner": "rey5137",
             "repo": "material",
-            "stars": 5934,
+            "stars": 5933,
             "topics": [
               "android",
               "java",
@@ -268,7 +268,7 @@
             "open_issues": 252,
             "owner": "prolificinteractive",
             "repo": "material-calendarview",
-            "stars": 5889,
+            "stars": 5888,
             "topics": [
               "android",
               "calendar",
@@ -481,7 +481,7 @@
             "open_issues": 102,
             "owner": "nickbutcher",
             "repo": "plaid",
-            "stars": 16149,
+            "stars": 16150,
             "topics": []
           },
           "first_seen": "2026-08-28T05:21:44.887Z"
@@ -523,7 +523,7 @@
             "open_issues": 35,
             "owner": "frogermcs",
             "repo": "InstaMaterial",
-            "stars": 4931,
+            "stars": 4930,
             "topics": []
           },
           "first_seen": "2026-08-28T05:21:44.887Z"
@@ -747,7 +747,7 @@
             "open_issues": 428,
             "owner": "google",
             "repo": "material-design-icons",
-            "stars": 54389,
+            "stars": 54399,
             "topics": [
               "android",
               "icons",
@@ -765,7 +765,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:40:54.956Z",
+    "last_updated": "2026-12-01T09:54:23.567Z",
     "original_repository_info": {
       "archived": false,
       "description": "关于 Material Design 的一切资料都在这里",
